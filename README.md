@@ -1,113 +1,144 @@
-<h1 align="center">
-  <strong>
-    <font color="#1565C0">AUTOMOBILE TUNE UP ORGANISER</font>
-  </strong>
-</h1>
 
-<p align="center">
-  <strong><em>DRIVE BETTER. SERVICE SMARTER.</em></strong>
+<div align="center">
+
+<h1>🚗 AUTOMOBILE TUNE UP ORGANISER</h1>
+
+<h3>DRIVE BETTER. SERVICE SMARTER.</h3>
+
+<img src="assets/automobile-banner.png" alt="Automobile Tune Up Organiser Banner" width="75%">
+
+<p>
+<strong>C PROGRAMMING</strong> ◆
+<strong>SEMESTER I</strong> ◆
+<strong>CONSOLE APPLICATION</strong> ◆
+<strong>FILE HANDLING</strong>
 </p>
 
-<p align="center">
-  <img src="assets/automobile-banner.png" alt="Automobile Tune Up Organiser Banner" width="75%">
-</p>
+<p><em>A Smart and Simple Automobile Service Management System</em></p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/C_Programming-00599C?style=for-the-badge" alt="C Programming">
-  <img src="https://img.shields.io/badge/Semester_I-orange?style=for-the-badge" alt="Semester I">
-  <img src="https://img.shields.io/badge/Console_Application-6A5ACD?style=for-the-badge" alt="Console Application">
-  <img src="https://img.shields.io/badge/File_Handling-228B22?style=for-the-badge" alt="File Handling">
-</p>
+</div>
 
 ---
 
-## 📌 Project Overview
+## 🔷 01. PROJECT OVERVIEW
 
-**Automobile Tune Up Organiser** is a console-based mini project developed using the C programming language. It helps manage automobile service records, customer details, vehicle information, and service charges.
+**Automobile Tune Up Organiser** is a C programming mini project developed to simplify automobile service management.
 
-The application provides separate modules for customers and mechanics. Customers can register their vehicle details and select services, while mechanics can securely access and manage service records.
+The application maintains customer details, vehicle information, selected services, and service charges. It provides two separate modules for customers and mechanics through a simple menu-driven console interface.
 
-## 🎯 Objectives
+This project demonstrates the practical implementation of fundamental C programming concepts, including structures, functions, searching, and file handling.
 
-- Maintain customer and vehicle details.
+---
+
+## 🎯 02. PROJECT OBJECTIVES
+
+- Maintain customer and vehicle information.
 - Allow customers to select multiple automobile services.
-- Calculate the total service cost automatically.
+- Calculate service charges automatically.
 - Store service records using file handling.
-- Allow mechanics to view and search service records.
-- Provide a simple menu-driven interface.
+- Enable mechanics to view and search customer records.
+- Provide an organised automobile service management system.
 
-## ✨ Features
+---
 
-### 👤 Customer Module
+## ✨ 03. KEY FEATURES
 
-- Customer registration.
-- Enter customer and vehicle details.
-- Select multiple automobile services.
-- Calculate total service charges.
-- Display all customer service records.
-- Search service details using vehicle number.
+### 👤 CUSTOMER MODULE
 
-### 🔧 Mechanic Module
+| Feature | Description |
+|---|---|
+| Customer Registration | Enter customer details |
+| Vehicle Details | Maintain vehicle information |
+| Service Selection | Select multiple services |
+| Cost Calculation | Calculate total charges |
+| Display Records | View customer service details |
+| Search Records | Search using vehicle number |
 
-- Password-protected mechanic login.
-- View all customer service records.
-- Search customer records using vehicle number.
-- Display matching service history.
-- Handle invalid login attempts.
+### 🔧 MECHANIC MODULE
 
-## 🛠️ Available Services
+| Feature | Description |
+|---|---|
+| Secure Login | Password-protected access |
+| View Records | Display all service records |
+| Search Records | Find records using vehicle number |
+| Service History | View matching customer details |
+| Login Validation | Handle incorrect passwords |
 
-| Service | Price |
-|---|---:|
-| Oil Change | ₹500 |
-| Engine Service | ₹1500 |
-| Wheel Alignment | ₹800 |
-| General Checkup | ₹300 |
+---
 
-## 🔄 Project Workflow
+## 🛠️ 04. AVAILABLE AUTOMOBILE SERVICES
+
+| S.No. | Service Name | Price |
+|:---:|---|---:|
+| 01 | Oil Change | ₹500 |
+| 02 | Engine Service | ₹1500 |
+| 03 | Wheel Alignment | ₹800 |
+| 04 | General Checkup | ₹300 |
+
+---
+
+## 🔄 05. SYSTEM WORKFLOW
+
+The application follows a menu-driven workflow with two main modules: Customer and Mechanic.
 
 ```mermaid
 flowchart TD
-    A([Start]) --> B[Main Menu]
+    A([START]) --> B[MAIN MENU]
     B --> C{Choose Module}
-    C -->|Customer| D[Customer Menu]
-    C -->|Mechanic| E[Mechanic Login]
+
+    C -->|Customer| D[CUSTOMER MENU]
+    C -->|Mechanic| E[MECHANIC LOGIN]
+
     D --> F[Register Customer]
-    F --> G[Enter Vehicle Details]
-    G --> H[Select Services]
-    H --> I[Calculate Total Cost]
-    I --> J[Save Record in Services.txt]
+    F --> G[Enter Customer and Vehicle Details]
+    G --> H[Select Multiple Services]
+    H --> I[Calculate Total Charges]
+    I --> J[Save Records in Services.txt]
+
     D --> K[Display / Search Records]
-    E --> L{Password Valid?}
-    L -->|Yes| M[Mechanic Menu]
+
+    E --> L{Valid Password?}
+    L -->|Yes| M[MECHANIC MENU]
     L -->|No| N[Display Login Error]
-    M --> O[View / Search Records]
-    J --> P[Exit]
-    K --> P
-    N --> P
-    O --> P
+
+    M --> O[View All Service Records]
+    M --> P[Search Customer Record]
+
+    J --> Q([EXIT])
+    K --> Q
+    N --> Q
+    O --> Q
+    P --> Q
 ```
 
-## 💻 Technologies Used
+---
 
-- **Programming Language:** C
-- **Application Type:** Console-based application
-- **File Handling:** Text file storage
-- **Compiler:** GCC / Turbo C compatible compiler
+## 💻 06. TECHNOLOGIES & CONCEPTS
 
-## 🧠 Concepts Used
+### Technologies Used
+
+| Technology | Purpose |
+|---|---|
+| C Programming | Application development |
+| GCC Compiler | Compilation and execution |
+| File Handling | Record storage |
+| Text File | Maintaining service records |
+
+### Programming Concepts
 
 - Structures
 - Functions
-- Conditional statements
-- Loops
 - Arrays
-- String handling
-- File handling
-- Searching records
-- Menu-driven programming
+- Loops
+- Conditional Statements
+- String Handling
+- File Handling
+- Searching
+- Menu-driven Programming
 
-## 📂 Project Structure
+---
+
+## 📂 07. PROJECT STRUCTURE
 
 ```text
 Automobile-Tune-Up-Organiser-Project/
@@ -136,73 +167,81 @@ Automobile-Tune-Up-Organiser-Project/
     └── 15_exit_program.png
 ```
 
-## 📸 Project Screenshots
+---
+
+## 📸 08. PROJECT SCREENSHOTS
 
 The following screenshots illustrate the different modules and test cases of the application.
 
-### 1. Main Menu
+### 👤 CUSTOMER MODULE
+
+**01. Main Menu**
 
 ![Main Menu](screenshots/01_main_menu_customer.png)
 
-### 2. Customer Menu
+**02. Customer Menu**
 
 ![Customer Menu](screenshots/02_customer_menu.png)
 
-### 3. Add Customer with Multiple Services
+**03. Add Customer with Multiple Services**
 
 ![Add Customer](screenshots/03_add_customer_multiple_services.png)
 
-### 4. Add Another Customer
+**04. Add Another Customer**
 
 ![Add Another Customer](screenshots/04_add_another_customer.png)
 
-### 5. Display All Customer Services
+**05. Display All Customer Services**
 
 ![Display All Services](screenshots/05_display_all_customer_services.png)
 
-### 6. Customer Search – Record Found
+**06. Customer Search – Record Found**
 
 ![Customer Search Found](screenshots/06_customer_search_found.png)
 
-### 7. Customer Search – Record Not Found
+**07. Customer Search – Record Not Found**
 
 ![Customer Search Not Found](screenshots/07_customer_search_not_found.png)
 
-### 8. Exit Customer Module
+**08. Exit Customer Module**
 
 ![Exit Customer Module](screenshots/08_exit_customer_module.png)
 
-### 9. Mechanic Login – Wrong Password
+### 🔧 MECHANIC MODULE
+
+**09. Mechanic Login – Incorrect Password**
 
 ![Wrong Password](screenshots/09_mechanic_login_wrong_password.png)
 
-### 10. Mechanic Login – Successful Login
+**10. Mechanic Login – Successful Login**
 
 ![Successful Login](screenshots/10_mechanic_login_success.png)
 
-### 11. Mechanic View All Services
+**11. Mechanic View All Services**
 
-![Mechanic View All Services](screenshots/11_mechanic_view_all_services.png)
+![View All Services](screenshots/11_mechanic_view_all_services.png)
 
-### 12. Mechanic Search – Record Not Found
+**12. Mechanic Search – Record Not Found**
 
 ![Mechanic Search Not Found](screenshots/12_mechanic_search_not_found.png)
 
-### 13. Mechanic Search – Record Found
+**13. Mechanic Search – Record Found**
 
 ![Mechanic Search Found](screenshots/13_mechanic_search_found.png)
 
-### 14. Exit Mechanic Module
+**14. Exit Mechanic Module**
 
 ![Exit Mechanic Module](screenshots/14_exit_mechanic_module.png)
 
-### 15. Exit Program
+### 🏁 PROGRAM EXIT
+
+**15. Exit Program**
 
 ![Exit Program](screenshots/15_exit_program.png)
 
-> **Note:** The screenshots are recreated terminal-output examples representing the application's expected test cases.
+---
 
-## ⚙️ How to Run the Project
+## ⚙️ 09. HOW TO RUN THE PROJECT
 
 ### Step 1: Clone the Repository
 
@@ -216,4 +255,99 @@ git clone https://github.com/deepikaroshini2007/Automobile-Tune-Up-Organiser-Pro
 cd Automobile-Tune-Up-Organiser-Project
 ```
 
-### Step 3: Compile the C
+### Step 3: Compile the Program
+
+```bash
+gcc automobile_tune_up_organiser.c -o automobile
+```
+
+### Step 4: Execute the Program
+
+**Windows**
+
+```bash
+automobile.exe
+```
+
+**Linux / macOS**
+
+```bash
+./automobile
+```
+
+---
+
+## 📁 10. DATA MANAGEMENT
+
+The application uses a text file named `Services.txt` to store automobile service records.
+
+File handling allows the program to save, retrieve, and display previously stored customer service information.
+
+---
+
+## ⭐ 11. PROJECT HIGHLIGHTS
+
+- Simple and user-friendly console interface.
+- Separate customer and mechanic modules.
+- Multiple service selection.
+- Automatic service charge calculation.
+- Vehicle-number-based record searching.
+- File-based record storage.
+- Password-protected mechanic access.
+
+---
+
+## 🚀 12. FUTURE ENHANCEMENTS
+
+- Database integration.
+- Graphical User Interface.
+- Online appointment booking.
+- Digital payment integration.
+- Automated service reminders.
+- Customer service history dashboard.
+
+---
+
+## 👩‍💻 13. PROJECT TEAM
+
+**SEMESTER I MINI PROJECT**
+
+| S.No. | Team Member |
+|:---:|---|
+| 01 | Bhagya Sree B |
+| 02 | Deepika S |
+| 03 | Divya Bharathi S |
+
+---
+
+## 🎓 14. PROJECT DETAILS
+
+| Category | Details |
+|---|---|
+| Project Title | Automobile Tune Up Organiser |
+| Project Type | Semester I Mini Project |
+| Programming Language | C |
+| Domain | Automobile Service Management |
+| Application Type | Console-Based |
+
+---
+
+## 🏁 15. CONCLUSION
+
+The **Automobile Tune Up Organiser** demonstrates the practical application of fundamental C programming concepts in an automobile service management scenario.
+
+The project provides an organised approach to managing customer details, vehicle information, service selections, and service records.
+
+It also helps strengthen programming knowledge, logical thinking, and problem-solving skills through practical implementation.
+
+---
+
+<p align="center">
+
+**🚗 DRIVE BETTER. SERVICE SMARTER.**
+
+*Made with ❤️ using C Programming*
+
+Automobile Tune Up Organiser | Semester I Mini Project
+
+</p>
