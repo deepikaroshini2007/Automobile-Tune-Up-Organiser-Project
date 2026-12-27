@@ -1,201 +1,177 @@
  <div align="center">
+  <img src="assets/automobile-banner.png" alt="Automobile Tune Up Organiser" width="100%">
+</div>
 
-<img src="https://img.shields.io/badge/AUTOMOTIVE-SERVICE%20MANAGEMENT-0B1F3A?style=for-the-badge&labelColor=2563EB" />
+<div align="center">
 
-# AUTOMOBILE TUNE UP ORGANISER
+<img src="https://img.shields.io/badge/C-Programming-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C Programming">
+<img src="https://img.shields.io/badge/Semester-I-0078D4?style=for-the-badge" alt="Semester I">
+<img src="https://img.shields.io/badge/Console-Application-1E90FF?style=for-the-badge" alt="Console Application">
+<img src="https://img.shields.io/badge/File-Handling-0078D4?style=for-the-badge" alt="File Handling">
 
 ### DRIVE BETTER. SERVICE SMARTER.
 
-**A C Programming Mini Project | Semester I**
+**A Simple and Efficient Automobile Service Management System**
 
-*A simple and organised solution for managing automobile service records, customer details and service charges.*
-
-<br>
-
-![C Programming](https://img.shields.io/badge/C_PROGRAMMING-2563EB?style=for-the-badge&logo=c&logoColor=white)
-![Semester I](https://img.shields.io/badge/SEMESTER-I-0B1F3A?style=for-the-badge)
-![Console Application](https://img.shields.io/badge/CONSOLE_APPLICATION-1D4ED8?style=for-the-badge)
-![File Handling](https://img.shields.io/badge/FILE_HANDLING-334155?style=for-the-badge)
-
----
-
-**A SIMPLE SOLUTION FOR SMARTER VEHICLE SERVICE MANAGEMENT**
+[Project Overview](#-project-overview) • [Features](#-key-features) • [Workflow](#-project-workflow) • [Screenshots](#-project-screenshots) • [How to Run](#-how-to-run)
 
 </div>
 
-<table>
-<tr>
-<td align="center" width="50%">
-
-### 02
-
-**SYSTEM MODULES**
-
-Customer & Mechanic
-
-</td>
-<td align="center" width="50%">
-
-### 04
-
-**SERVICE CATEGORIES**
-
-Automobile Services
-
-</td>
-</tr>
-<tr>
-<td align="center" width="50%">
-
-### C
-
-**PROGRAMMING LANGUAGE**
-
-C Language
-
-</td>
-<td align="center" width="50%">
-
-### TXT
-
-**DATA STORAGE**
-
-File Handling
-
-</td>
-</tr>
-</table>
-
 ---
 
-## <span style="color:#2563EB">01 / PROJECT OVERVIEW</span>
+## 🚗 Project Overview
 
-**Automobile Tune Up Organiser** is a C-based mini project developed to simplify the basic operations involved in an automobile service centre.
+**Automobile Tune Up Organiser** is a C-based console application developed as a Semester I mini project to simplify automobile service record management.
 
-The application provides separate interfaces for customers and mechanics. Customers can register their vehicle details, select multiple services and view their service information. Mechanics can access service records, view customer details and search for specific vehicles through a password-protected login.
+The system provides separate modules for customers and mechanics. Customers can register their vehicle details, select multiple services, and calculate service charges. Mechanics can log in to view and search customer service records.
 
-The project demonstrates how fundamental C programming concepts can be applied to a real-world service management scenario.
+The application uses C programming concepts and file handling to store and retrieve service information.
 
-> **PROJECT VISION**
->
-> Organising vehicle service information through a simple, structured and user-friendly console application.
+## 🎯 Problem Statement
 
----
+Managing automobile service records manually can lead to data loss, calculation errors, and difficulty retrieving customer information.
 
-## <span style="color:#2563EB">02 / THE PROBLEM</span>
+This project provides a simple computerized solution to maintain vehicle service details, calculate service costs, and retrieve customer records efficiently.
 
-Managing vehicle service information manually can become difficult when customer records, selected services and service charges need to be maintained.
+## 💡 Project Objectives
 
-**Key challenges**
-
-- Maintaining customer and vehicle information.
-- Recording multiple services for a single vehicle.
-- Calculating the total service cost.
-- Retrieving previous service details.
-- Providing organised access to service records.
-
-**OUR APPROACH**
-
-A simple console-based application that brings these basic operations together in one system.
-
----
-
-## <span style="color:#2563EB">03 / PROJECT OBJECTIVES</span>
-
-- Develop a simple automobile service management application.
+- Simplify automobile service record management.
 - Maintain customer and vehicle information.
 - Allow customers to select multiple services.
-- Calculate service charges automatically.
-- Store service records using file handling.
-- Provide mechanics with a separate login interface.
-- Enable searching and viewing of stored records.
+- Calculate the total service cost automatically.
+- Provide mechanics with access to customer service records.
+- Store and retrieve records using file handling.
 
----
+## ✨ Key Features
 
-## <span style="color:#2563EB">04 / SYSTEM CAPABILITIES</span>
-
-| Capability | Description |
+| Feature | Description |
 |---|---|
-| Customer Registration | Records customer and vehicle details. |
-| Multiple Service Selection | Allows customers to choose multiple services. |
-| Cost Calculation | Calculates the total charge. |
-| Record Display | Displays saved customer service details. |
-| Vehicle Search | Searches records using vehicle number. |
-| Mechanic Login | Provides password-protected access. |
-| Service History | Allows mechanics to view and search records. |
-| File Storage | Maintains records in `Services.txt`. |
+| Customer Registration | Register customer and vehicle details. |
+| Multiple Service Selection | Select more than one automobile service. |
+| Automatic Cost Calculation | Calculate the total amount based on selected services. |
+| Service Record Storage | Store customer details in a text file. |
+| Vehicle Search | Search service records using vehicle number. |
+| Mechanic Login | Password-protected mechanic module. |
+| View All Records | Display all stored customer service records. |
 
----
+## 🧩 System Modules
 
-## <span style="color:#2563EB">05 / SYSTEM MODULES</span>
+### 1. Customer Module
 
-### <img src="https://img.shields.io/badge/MODULE-01-2563EB?style=flat-square" /> CUSTOMER MODULE
+- Register customer details.
+- Enter vehicle information.
+- Select one or more automobile services.
+- Calculate the total service charge.
+- Display customer service details.
+- Search records using vehicle number.
 
-The customer module handles customer-side operations.
+### 2. Mechanic Module
 
-**Available operations**
+- Login using a password.
+- View all customer service records.
+- Search for a particular vehicle record.
+- Access previously stored service details.
 
-1. Register customer details.
-2. Enter vehicle information.
-3. Select one or multiple automobile services.
-4. Calculate the total service cost.
-5. Display customer service records.
-6. Search records using the vehicle number.
-7. Exit the customer module.
-
-### <img src="https://img.shields.io/badge/MODULE-02-0B1F3A?style=flat-square" /> MECHANIC MODULE
-
-The mechanic module provides access to stored service information through password-protected login.
-
-**Available operations**
-
-1. Mechanic authentication.
-2. View all customer service records.
-3. Search for a vehicle using its registration number.
-4. View matching service information.
-5. Exit the mechanic module.
-
----
-
-## <span style="color:#2563EB">06 / SERVICE DIRECTORY</span>
-
-The application includes the following automobile services:
+## 🔧 Available Services
 
 | Service | Service Charge |
 |---|---:|
 | Oil Change | ₹500 |
-| Engine Service | ₹1,500 |
+| Engine Service | ₹1500 |
 | Wheel Alignment | ₹800 |
 | General Checkup | ₹300 |
 
-<div align="center">
+*Customers can select multiple services, and the total charge is calculated automatically.*
 
-### SERVICE COST CALCULATION
-
-**TOTAL COST = SUM OF ALL SELECTED SERVICE CHARGES**
-
-</div>
-
----
-
-## <span style="color:#2563EB">07 / SYSTEM WORKFLOW</span>
-
-The following flowchart represents the overall working process of the application.
+## 🔄 Project Workflow
 
 ```mermaid
 flowchart TD
     A([Start]) --> B[Main Menu]
     B --> C{Select Module}
-
     C -->|Customer| D[Customer Menu]
     C -->|Mechanic| E[Mechanic Login]
-    C -->|Exit| Z([End])
-
-    D --> F{Customer Operation}
-    F -->|Register| G[Enter Customer and Vehicle Details]
-    G --> H[Select Multiple Services]
+    D --> F[Register Customer]
+    F --> G[Enter Vehicle Details]
+    G --> H[Select Services]
     H --> I[Calculate Total Cost]
     I --> J[Save Record in Services.txt]
-    J --> D
+    J --> K[Display or Search Record]
+    K --> B
+    E --> L{Password Valid?}
+    L -->|Yes| M[Mechanic Menu]
+    L -->|No| E
+    M --> N[View All Records / Search]
+    N --> B
+    B --> O([Exit])
+```
 
-    F -->|Display| K[Display
+## 🖥️ Project Screenshots
+
+The following screenshots demonstrate the application's menu options and major operations.
+
+### 01. Main Menu
+
+![Main Menu](screenshots/01_main_menu_customer.png)
+
+### 02. Customer Menu
+
+![Customer Menu](screenshots/02_customer_menu.png)
+
+### 03. Customer Registration and Multiple Service Selection
+
+![Customer Registration](screenshots/03_add_customer_multiple_services.png)
+
+### 04. Adding Another Customer
+
+![Add Another Customer](screenshots/04_add_another_customer.png)
+
+### 05. Display All Customer Service Records
+
+![Display All Records](screenshots/05_display_all_customer_services.png)
+
+### 06. Customer Search – Record Found
+
+![Customer Search Found](screenshots/06_customer_search_found.png)
+
+### 07. Customer Search – Record Not Found
+
+![Customer Search Not Found](screenshots/07_customer_search_not_found.png)
+
+### 08. Exit Customer Module
+
+![Exit Customer Module](screenshots/08_exit_customer_module.png)
+
+### 09. Mechanic Login – Invalid Password
+
+![Wrong Password](screenshots/09_mechanic_login_wrong_password.png)
+
+### 10. Mechanic Login – Successful Login
+
+![Successful Login](screenshots/10_mechanic_login_success.png)
+
+### 11. Mechanic – View All Service Records
+
+![Mechanic View Records](screenshots/11_mechanic_view_all_services.png)
+
+### 12. Mechanic Search – Record Not Found
+
+![Mechanic Search Not Found](screenshots/12_mechanic_search_not_found.png)
+
+### 13. Mechanic Search – Record Found
+
+![Mechanic Search Found](screenshots/13_mechanic_search_found.png)
+
+### 14. Exit Mechanic Module
+
+![Exit Mechanic Module](screenshots/14_exit_mechanic_module.png)
+
+### 15. Exit Application
+
+![Exit Program](screenshots/15_exit_program.png)
+
+> **Note:** Screenshots are recreated terminal-output examples representing the application's workflow.
+
+## 🛠️ Technology Stack
+
+| Technology
